@@ -21,7 +21,7 @@
   "devDependencies": {
     "eslint-config-custom": "workspace:*",
     "prettier": "^3.2.5",
-    "turbo": "^1.12.4"
+    "turbo": "^2.9.14"
   },
   "engines": {
     "node": ">=18.0.0",
