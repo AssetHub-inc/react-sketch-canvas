@@ -22,7 +22,7 @@
     "@tabler/icons-react": "^2.47.0",
     "@types/react": "^18.2.56",
     "@types/react-dom": "^18.2.19",
-    "astro": "^4.3.5",
+    "astro": "^6.4.6",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
     "react-sketch-canvas": "workspace:*",
